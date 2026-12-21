@@ -1,7 +1,6 @@
 # Fontini
 
-<img width="500" height="500" alt="Gemini_Generated_Image_yv034zyv034zyv03" src="https://github.com/user-attachments/assets/4f93431a-924d-41ea-99f3-13b17e31eceb" />
-
+<img width="500" height="500" alt="Glossy Ribbon F Logo with Fontini" src="https://github.com/user-attachments/assets/70ee6b38-6c8a-4b62-9af6-20bbd4f8a2a4" />
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![React](https://img.shields.io/badge/React-18.x-blue.svg)](https://reactjs.org/)
