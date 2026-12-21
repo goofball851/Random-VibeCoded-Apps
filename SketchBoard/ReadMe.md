@@ -1,5 +1,4 @@
-
-<img width="500" height="500" alt="Gemini_Generated_Image_l9sq1ml9sq1ml9sq" src="https://github.com/user-attachments/assets/b390b085-d983-4eed-8a71-15a0b8210293" />
+<img width="271" height="362" alt="SketchBoard_ Infinite Ideas in Motion" src="https://github.com/user-attachments/assets/76bae18a-5601-4e07-8d5f-7cd29135a0a1" />
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![React](https://img.shields.io/badge/react-18.0+-61dafb.svg)
